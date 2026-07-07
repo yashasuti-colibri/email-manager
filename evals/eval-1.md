@@ -1,0 +1,14 @@
+# Eval #1: Email Triage Classification
+
+Accuracy: (pending labels)
+
+| ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
+| --- | --- | --- | --- | --- | --- | --- |
+| AAQkAGYxODMwMWI1LTNjZDktNDYyNy1hNTY5LWQyNzllMGVjOTUwMQAQAKphbW3seaNBrSmhtgO3zS8= | [EXTERNAL] You've completed your training | KnowBe4 | Thank you for completing your assigned training. Completed Campaign: 2026 Corporate Security Awareness Training | noise | TODO | |
+| AAQkAGYxODMwMWI1LTNjZDktNDYyNy1hNTY5LWQyNzllMGVjOTUwMQAQAE0JM_I2MelGgSjh7Tyk6Ho= | One Week Remaining: Complete Your 2026 Security Awareness Training | Colibri Corporate Communications | We have one week remaining in our 2026 Security Awareness Training campaign, and I want to thank everyone who has already completed. We're currently at 43% completion | fyi | TODO | |
+| AAQkAGYxODMwMWI1LTNjZDktNDYyNy1hNTY5LWQyNzllMGVjOTUwMQAQAHGLfTFh9bBDnnN8P1c3nVg= | [EXTERNAL] Colibri on Slack: New Account Details | Slack | Welcome to Slack. You've joined your first Slack workspace. Here are your account details, along with some tips to help you get started. | noise | TODO | |
+| AAQkAGYxODMwMWI1LTNjZDktNDYyNy1hNTY5LWQyNzllMGVjOTUwMQAQABeWqb0f-yhFm1ISZFot-hg= | [EXTERNAL] Slack confirmation code: YI9-O8X | Slack | Confirm your email address. Here's your confirmation code. You can copy it into the open browser window or click the link below to confirm. Code: YI9-O8X | noise | TODO | |
+| AAQkAGYxODMwMWI1LTNjZDktNDYyNy1hNTY5LWQyNzllMGVjOTUwMQAQAKqBt8iLSZJCmv4t091CPME= | Ask Me Anything Recap: Welcoming Audirie & Exploring the Power of Simulation-Based Learning | Colibri Corporate Communications | Thank you to everyone who joined our July 1 Ask Me Anything session focused on Audirie, Colibri's recent acquisition, and the opportunities in AI-powered, simulation-based learning | fyi | TODO | |
+| AAQkAGYxODMwMWI1LTNjZDktNDYyNy1hNTY5LWQyNzllMGVjOTUwMQAQADDPG2QLreBNucB_toeRxEQ= | [EXTERNAL] Secure link to log in to Claude.ai \| 2026-07-06 23:16:25 | Anthropic | Let's get you signed in. Sign in with the secure link below. If you didn't request this email, you can safely ignore it. | noise | TODO | |
+| AAQkAGYxODMwMWI1LTNjZDktNDYyNy1hNTY5LWQyNzllMGVjOTUwMQAQAEemFmjS5ShLrTZJeOtpzo8= | [EXTERNAL] Secure link to log in to Claude.ai \| 2026-07-06 23:14:16 | Anthropic | Let's get you signed in. Sign in with the secure link below. If you didn't request this email, you can safely ignore it. | noise | TODO | |
+| AAQkAGYxODMwMWI1LTNjZDktNDYyNy1hNTY5LWQyNzllMGVjOTUwMQAQAPcqlZZzLadCl9QiwwU8HE8= | [EXTERNAL] Yash, track time as you work | Intervals Support Team | Track time as you work. The timer is the easiest way to track your time. Start it when you begin a task, stop it when you're done. No need to remember to log time later. | noise | TODO | |
